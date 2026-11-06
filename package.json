@@ -1,6 +1,10 @@
 {
   "name": "grillade",
   "version": "1.0.0",
+  "description": "A Vue 3 data-grid component",
+  "keywords": ["vue", "javascript", "data-grid"],
+  "homepage": "https://github.com/jods4/grillade",
+  "license": "MIT",
   "type": "module",
   "files": [ "dist" ],
   "main": "./dist/index.js",
