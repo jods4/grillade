@@ -406,8 +406,8 @@
       return exportExcel(exported, columns, name);
     },
 
-    refresh() {
-      refresh();
+    refresh(scrollToTop?: boolean) {
+      refresh(scrollToTop);
       emit("refresh");
     },
 

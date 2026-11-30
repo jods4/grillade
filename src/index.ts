@@ -5,6 +5,7 @@ import DataGrid from "./datagrid.vue";
 import "./datagrid.css";
 
 export { DataGrid };
+export { fetchAllPages } from "./excel";
 export { getRowItem } from "./item";
 export { default as i18n } from "./i18n";
 export { configure } from "./options";

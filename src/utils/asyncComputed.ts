@@ -24,6 +24,7 @@ export function asyncComputed<T>(f: () => MaybePromise<T>, initial?: T, onChange
   return {
     current: last,
     pending,
+    invalidate: next,
     stop,
   };
 }
