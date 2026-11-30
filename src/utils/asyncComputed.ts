@@ -12,7 +12,7 @@ export function asyncComputed<T>(
   f: () => MaybePromise<T>,
   initial: T,
   onChange?: (newValue: T) => void,
-): { current: Ref<T>; pending: Ref<boolean>; stop(): void };
+): { current: Ref<T>; pending: Ref<boolean>; invalidate: () => void; stop(): void };
 
 export function asyncComputed<T>(f: () => MaybePromise<T>, initial?: T, onChange?: (newValue: T) => void) {
   const { next, last, pending } = awaitLast(f, {

@@ -125,8 +125,8 @@ function download(buffer: Uint8Array<ArrayBuffer>, name?: string) {
 export async function* fetchAllPages<T extends Data>(
   f: ODataFunction<T>,
   odata: ODataRequest<T>,
-  preSort: SortDescriptor<T>,
-  sort: SortColumn<T>[],
+  preSort: SortDescriptor<T> = [],
+  sort: SortColumn<T>[] = [],
 ) {
   const query = {
     ...odata,
