@@ -2,7 +2,6 @@ import type { Workbook } from "documonster/excel";
 
 import type { Column, ColumnDefinition, Data } from "./columns";
 import type { ODataFunction } from "./data";
-import type { ODataRequest } from "./odata";
 import type { SortDescriptor, SortColumn } from "./sort";
 
 export const hooks = {
@@ -124,7 +123,7 @@ function download(buffer: Uint8Array<ArrayBuffer>, name?: string) {
 
 export async function* fetchAllPages<T extends Data>(
   f: ODataFunction<T>,
-  odata: ODataRequest<T>,
+  odata: any,
   preSort: SortDescriptor<T> = [],
   sort: SortColumn<T>[] = [],
 ) {

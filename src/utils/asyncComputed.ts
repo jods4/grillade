@@ -5,6 +5,7 @@ import { awaitLast } from "./awaitLast";
 export function asyncComputed<T>(f: () => MaybePromise<T>): {
   current: Ref<T | undefined>;
   pending: Ref<boolean>;
+  invalidate: () => void;
   stop(): void;
 };
 
